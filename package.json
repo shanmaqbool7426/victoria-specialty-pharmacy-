@@ -5,8 +5,8 @@
   "description": "Fast, accessible, zero-dependency website for an independent pharmacy.",
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
-    "dev": "node build.mjs --serve"
+    "build": "node init && node build.mjs",
+    "dev": "node init && node build.mjs --serve"
   },
   "engines": {
     "node": ">=18.17"
