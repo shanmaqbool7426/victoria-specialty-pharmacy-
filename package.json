@@ -1,0 +1,14 @@
+{
+  "name": "pharmacy-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fast, accessible, zero-dependency website for an independent pharmacy.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}

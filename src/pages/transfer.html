@@ -1,0 +1,122 @@
+<!--meta {"title": "Transfer Your Prescriptions", "crumb": "Transfer a Prescription", "description": "Transfer your prescriptions to Victoria Specialty Pharmacy in Amityville, NY in two minutes. We contact your old pharmacy and set up your insurance for you."} -->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-current="page">Transfer</li></ol>
+    <h1>Transfer your prescriptions to us</h1>
+    <p class="lead">Tell us where your prescriptions are now. We'll contact your old pharmacy, set up your insurance and call you when everything is ready.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container form-shell">
+    <div class="form-card">
+      <form data-form="transfer" data-prefix="TR" data-title="Transfer request" action="#" method="post">
+        <div class="notice" data-form-error hidden><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><p>Sorry, your request didn't go through. Please try again or call <a href="tel:{{site.phoneHref}}">{{site.phone}}</a>.</p></div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>1</span> Patient details</h2>
+          <div class="fields">
+            <div class="field"><label for="t-first">First name<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-first" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="t-last">Last name<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-last" name="last_name" autocomplete="family-name" required></div>
+            <div class="field"><label for="t-dob">Date of birth<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-dob" name="dob" type="date" data-past autocomplete="bday" required></div>
+            <div class="field"><label for="t-phone">Mobile phone<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(631) 555-0123" pattern="\(\d{3}\) \d{3}-\d{4}" data-pattern-msg="Enter a 10-digit phone number." required></div>
+            <div class="field field--full"><label for="t-email">Email <span class="muted">(optional)</span></label><input class="input" id="t-email" name="email" type="email" autocomplete="email"></div>
+            <div class="field field--full"><label for="t-allergies">Allergies <span class="muted">(optional)</span></label><input class="input" id="t-allergies" name="allergies" placeholder="e.g. Penicillin, or none"></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>2</span> Your current pharmacy</h2>
+          <div class="fields">
+            <div class="field"><label for="t-pharm">Pharmacy name<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-pharm" name="current_pharmacy" placeholder="e.g. CVS on Merrick Rd" required></div>
+            <div class="field"><label for="t-pharm-phone">Pharmacy phone <span class="muted">(if known)</span></label><input class="input" id="t-pharm-phone" name="current_pharmacy_phone" type="tel" inputmode="tel" pattern="\(\d{3}\) \d{3}-\d{4}" data-pattern-msg="Enter a 10-digit phone number."></div>
+            <div class="field field--full">
+              <label for="t-type">Type of prescription</label>
+              <select class="select" id="t-type" name="type">
+                <option value="regular">Everyday prescriptions</option>
+                <option value="specialty">Specialty medication</option>
+                <option value="both">Both</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="field mt-3" style="border:0;padding:0;margin-inline:0" data-field>
+            <legend class="label" style="margin-bottom:10px">Which prescriptions?<span class="req" aria-hidden="true">*</span></legend>
+            <div class="choice-cards">
+              <div class="choice-card"><input type="radio" id="t-all" name="which" value="all" required checked><label for="t-all"><span><strong>All of them</strong><small>Transfer everything on file</small></span></label></div>
+              <div class="choice-card"><input type="radio" id="t-some" name="which" value="some"><label for="t-some"><span><strong>Only some</strong><small>I'll list them</small></span></label></div>
+            </div>
+          </fieldset>
+          <div class="fields mt-3" data-show-when="which=some" hidden>
+            <div class="field field--full"><label for="t-list">Medications to transfer<span class="req" aria-hidden="true">*</span></label><textarea class="textarea" id="t-list" name="medications" placeholder="One per line, e.g. Lisinopril 10 mg" required></textarea></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>3</span> Insurance <small class="muted" style="font-weight:400">(optional)</small></h2>
+          <div class="fields">
+            <div class="field"><label for="t-plan">Insurance plan</label><input class="input" id="t-plan" name="insurance_plan" placeholder="e.g. Fidelis, Aetna, Medicare"></div>
+            <div class="field"><label for="t-member">Member ID</label><input class="input" id="t-member" name="member_id"></div>
+            <div class="field field--full"><p class="hint mb-0">Please bring your insurance card the first time you pick up, or we'll ask for the details when we call.</p></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>4</span> Pickup or delivery</h2>
+          <fieldset class="field" style="border:0;padding:0;margin:0" data-field>
+            <legend class="visually-hidden">How would you like to receive your medications?</legend>
+            <div class="choice-cards">
+              <div class="choice-card"><input type="radio" id="t-pickup" name="fulfilment" value="pickup" required checked><label for="t-pickup"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><strong>Pick up in store</strong><small>{{site.address.street}}</small></span></label></div>
+              <div class="choice-card"><input type="radio" id="t-delivery" name="fulfilment" value="delivery"><label for="t-delivery"><span class="hv-ico hv-ico--gold"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg></span><span><strong>Free delivery</strong><small>Local, to your door</small></span></label></div>
+            </div>
+          </fieldset>
+          <div class="fields mt-3" data-show-when="fulfilment=delivery" hidden>
+            <div class="field field--full"><label for="t-street">Delivery address<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-street" name="street" autocomplete="address-line1" required></div>
+            <div class="field"><label for="t-apt">Apt / unit</label><input class="input" id="t-apt" name="unit" autocomplete="address-line2"></div>
+            <div class="field"><label for="t-zip">ZIP code<span class="req" aria-hidden="true">*</span></label><input class="input" id="t-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="\d{5}" maxlength="5" data-pattern-msg="Enter a 5-digit ZIP code." required></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="field" data-field>
+            <label class="check"><input type="checkbox" name="consent" value="Yes" data-label="Agreed to be contacted" required> <span>I authorize {{site.name}} to request my prescription records from my current pharmacy and to contact me by phone or text about this transfer.</span></label>
+          </div>
+          <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave empty<input name="company_website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="form-foot">
+            <p class="secure-note"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> Encrypted and handled under HIPAA</p>
+            <button class="btn btn--accent" type="submit">Request transfer</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="form-success" data-form-success>
+        <div class="form-success__icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 class="h2">Thank you, we got your request</h2>
+        <p class="lead">We've got your transfer request. A pharmacist will contact your old pharmacy and call you if we need anything else.</p>
+        <p>Your reference: <span class="ref" data-ref></span></p>
+        <div class="btn-row center"><a class="btn btn--primary" href="/">Back to home</a><a class="btn btn--ghost" href="tel:{{site.phoneHref}}">Call {{site.phone}}</a></div>
+      </div>
+    </div>
+
+    <aside class="aside-sticky">
+      <div class="aside-card aside-card--photo">
+        <img src="/assets/img/photos/pharmacist-portrait.jpg" alt="Pharmacist in a white coat standing in the pharmacy" width="1600" height="2400" loading="lazy">
+      </div>
+      <div class="aside-card aside-card--dark">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> What happens next</h3>
+        <ul class="checklist checklist--light" style="font-size:1rem;color:#dbe4ee">
+          <li>We call your old pharmacy and transfer the prescriptions</li>
+          <li>We run your insurance and check your copays</li>
+          <li>We contact you when everything is ready</li>
+        </ul>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg> Good to know</h3>
+        <p>Some controlled substances can only be transferred once under federal rules, and some can't be transferred at all. If that applies to you, we'll contact your doctor for a new prescription.</p>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Rather talk it through?</h3>
+        <p>Call <a href="tel:{{site.phoneHref}}">{{site.phone}}</a> and we'll take the details over the phone.</p>
+      </div>
+    </aside>
+  </div>
+</section>

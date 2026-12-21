@@ -1,0 +1,110 @@
+<!--meta {"title": "Refill a Prescription Online", "crumb": "Refill a Prescription", "description": "Request a prescription refill online from Victoria Specialty Pharmacy in Amityville, NY. Choose pickup or free local delivery, and we'll let you know when it's ready."} -->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-current="page">Refill</li></ol>
+    <h1>Refill a prescription</h1>
+    <p class="lead">Enter your Rx number and choose pickup or free delivery. We'll call or text you when it's ready.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container form-shell">
+    <div class="form-card">
+      <form data-form="refill" data-prefix="RF" data-title="Refill request" data-require-one="rx_number[] medication[]" action="#" method="post">
+        <div class="notice" data-form-error hidden><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><p>Sorry, your request didn't go through. Please try again or call <a href="tel:{{site.phoneHref}}">{{site.phone}}</a>.</p></div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>1</span> Patient details</h2>
+          <div class="fields">
+            <div class="field"><label for="r-first">First name<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-first" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="r-last">Last name<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-last" name="last_name" autocomplete="family-name" required></div>
+            <div class="field"><label for="r-dob">Date of birth<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-dob" name="dob" type="date" data-past autocomplete="bday" required><span class="hint">Used only to match your pharmacy profile.</span></div>
+            <div class="field"><label for="r-phone">Mobile phone<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(631) 555-0123" pattern="\(\d{3}\) \d{3}-\d{4}" data-pattern-msg="Enter a 10-digit phone number." required></div>
+            <div class="field field--full"><label for="r-email">Email <span class="muted">(optional)</span></label><input class="input" id="r-email" name="email" type="email" autocomplete="email"></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>2</span> Prescriptions to refill</h2>
+          <div data-repeat="8">
+            <div data-repeat-list></div>
+            <template>
+              <div class="repeat-row">
+                <div class="field"><label for="r-rx">Rx number</label><input class="input" id="r-rx" name="rx_number[]" inputmode="numeric" placeholder="e.g. 1234567"></div>
+                <div class="field"><label for="r-med">Medication name <span class="muted">(if no Rx #)</span></label><input class="input" id="r-med" name="medication[]" placeholder="e.g. Metformin 500 mg"></div>
+                <button class="icon-btn" type="button" data-repeat-remove aria-label="Remove this prescription"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+              </div>
+            </template>
+            <button class="add-row" type="button" data-repeat-add><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg> Add another prescription</button>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2 class="form-section__title"><span>3</span> Pickup or delivery</h2>
+          <fieldset class="field" style="border:0;padding:0;margin:0" data-field>
+            <legend class="visually-hidden">How would you like to receive it?</legend>
+            <div class="choice-cards">
+              <div class="choice-card">
+                <input type="radio" id="r-pickup" name="fulfilment" value="pickup" required checked>
+                <label for="r-pickup"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><strong>Pick up in store</strong><small>{{site.address.street}}, {{site.address.city}}</small></span></label>
+              </div>
+              <div class="choice-card">
+                <input type="radio" id="r-delivery" name="fulfilment" value="delivery">
+                <label for="r-delivery"><span class="hv-ico hv-ico--gold"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg></span><span><strong>Free delivery</strong><small>Local, to your door</small></span></label>
+              </div>
+            </div>
+          </fieldset>
+          <div class="fields mt-3" data-show-when="fulfilment=delivery" hidden>
+            <div class="field field--full"><label for="r-street">Delivery address<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-street" name="street" autocomplete="address-line1" required></div>
+            <div class="field"><label for="r-apt">Apt / unit</label><input class="input" id="r-apt" name="unit" autocomplete="address-line2"></div>
+            <div class="field"><label for="r-zip">ZIP code<span class="req" aria-hidden="true">*</span></label><input class="input" id="r-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="\d{5}" maxlength="5" data-pattern-msg="Enter a 5-digit ZIP code." required></div>
+          </div>
+          <div class="fields mt-3">
+            <div class="field field--full"><label for="r-notes">Anything we should know? <span class="muted">(optional)</span></label><textarea class="textarea" id="r-notes" name="notes" placeholder="e.g. I'm running low, or please call before delivering"></textarea></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="field" data-field>
+            <label class="check"><input type="checkbox" name="consent" value="Yes" data-label="Agreed to be contacted" required> <span>I agree to be contacted by phone or text about this request. Message and data rates may apply. This form is not for emergencies.</span></label>
+          </div>
+          <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave empty<input name="company_website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="form-foot">
+            <p class="secure-note"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> Encrypted and handled under HIPAA</p>
+            <button class="btn btn--accent" type="submit">Send refill request</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="form-success" data-form-success>
+        <div class="form-success__icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 class="h2">Thank you, we got your request</h2>
+        <p class="lead">We'll contact you when your refill is ready. Most refills are ready the same business day.</p>
+        <p>Your reference: <span class="ref" data-ref></span></p>
+        <div class="btn-row center"><a class="btn btn--primary" href="/">Back to home</a><a class="btn btn--ghost" href="tel:{{site.phoneHref}}">Call {{site.phone}}</a></div>
+      </div>
+    </div>
+
+    <aside class="aside-sticky">
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-search"/></svg> Where's my Rx number?</h3>
+        <p>It's printed on your prescription label, usually near the top and marked "Rx" or "Rx #".</p>
+        <div class="rx-label" aria-hidden="true">
+          <div class="rx-label__top"><span>Victoria Specialty Pharmacy</span><span>{{site.phone}}</span></div>
+          <div><mark>Rx# 1234567</mark> &nbsp; Refills: 3</div>
+          <div class="lines"><span style="width:80%"></span><span style="width:60%"></span><span style="width:70%"></span></div>
+        </div>
+        <p>No label? Just type the medication name instead.</p>
+      </div>
+      <div class="aside-card aside-card--dark">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Rather call?</h3>
+        <p>You can also order your refill by phone.</p>
+        <a class="btn btn--accent btn--block mt-2" href="tel:{{site.phoneHref}}">{{site.phone}}</a>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> Pharmacy hours</h3>
+        <ul class="hours" data-hours>{{hoursList}}</ul>
+      </div>
+    </aside>
+  </div>
+</section>

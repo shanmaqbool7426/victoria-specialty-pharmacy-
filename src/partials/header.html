@@ -1,0 +1,63 @@
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__status"><span class="status-dot" data-open-dot></span><span data-open-status>Mon–Fri 10–6 · Sat 10–2</span></p>
+    <p class="topbar__promo"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg> Free local delivery across {{site.delivery.area}}</p>
+    <p class="topbar__links">
+      <a href="{{site.mapsUrl}}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg> {{site.address.street}}, {{site.address.city}}</a>
+      <a href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> {{site.phone}}</a>
+    </p>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="{{site.name}}, home">
+      <img src="/assets/img/logo.svg" alt="" width="44" height="44">
+      <span class="brand__name">Victoria<span class="brand__sub">Specialty Pharmacy</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list">
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/specialty-pharmacy/" data-nav="specialty-pharmacy">Specialty</a></li>
+        <li><a href="/vaccines/" data-nav="vaccines">Vaccines</a></li>
+        <li><a href="/medical-supplies/" data-nav="medical-supplies">Supplies</a></li>
+        <li><a href="/transfer/" data-nav="transfer">Transfer</a></li>
+        <li><a href="/about/" data-nav="about">About</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="icon-btn hide-desktop" href="tel:{{site.phoneHref}}" aria-label="Call {{site.phone}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></a>
+      <a class="btn btn--accent btn--sm hide-mobile" href="/refill/">Refill a prescription</a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" data-nav-toggle>
+        <span class="visually-hidden">Menu</span>
+        <svg class="i i--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i--close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="drawer" id="drawer" data-drawer>
+    <nav aria-label="Mobile">
+      <ul class="drawer__list">
+        <li><a href="/specialty-pharmacy/" data-nav="specialty-pharmacy">Specialty pharmacy <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/services/" data-nav="services">All services <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/refill/" data-nav="refill">Refill a prescription <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/transfer/" data-nav="transfer">Transfer to us <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/vaccines/" data-nav="vaccines">Vaccines &amp; testing <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/medical-supplies/" data-nav="medical-supplies">Medical supplies <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/delivery/" data-nav="delivery">Free delivery <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/prescribers/" data-nav="prescribers">For prescribers <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/about/" data-nav="about">About us <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/faq/" data-nav="faq">FAQ <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/contact/" data-nav="contact">Contact &amp; directions <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </nav>
+    <div class="drawer__cta">
+      <a class="btn btn--primary btn--block" href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Call {{site.phone}}</a>
+      <a class="btn btn--ghost btn--block" href="{{site.mapsUrl}}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg> Get directions</a>
+    </div>
+  </div>
+</header>

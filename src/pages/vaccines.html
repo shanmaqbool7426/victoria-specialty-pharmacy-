@@ -1,0 +1,127 @@
+<!--meta {"title": "Vaccines & Flu Shots in Amityville, NY", "crumb": "Vaccines & Testing", "description": "Flu shots, COVID-19, shingles, pneumonia, RSV and travel vaccines at Victoria Specialty Pharmacy, 355 Broadway, Amityville NY. Walk in or request an appointment. Rapid flu and strep testing."} -->
+<section class="page-hero">
+  <div class="container split">
+    <div>
+      <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-current="page">Vaccines &amp; testing</li></ol>
+      <h1>Vaccines, flu shots &amp; testing</h1>
+      <p class="lead">Get vaccinated by a pharmacist at {{site.address.street}}, Amityville. Walk in during opening hours or request a time below. Most vaccines are covered by insurance.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#book">Request an appointment</a>
+        <a class="btn btn--ghost" href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> {{site.phone}}</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="/assets/img/photos/pharmacist-portrait.jpg" alt="Pharmacist in a white coat in the pharmacy" width="1600" height="2400">
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">Vaccines we offer</h2>
+      <p>Availability can change by season. Call us if you don't see the vaccine you need.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>Flu shot</h3><p>Recommended every year for everyone 6 months and older. Available from early fall.</p></div>
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>COVID-19</h3><p>Updated COVID-19 vaccine for eligible adults.</p></div>
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>Shingles</h3><p>Two-dose vaccine, recommended for adults 50 and older.</p></div>
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>Pneumonia</h3><p>For adults 50 and older, and younger adults with certain health conditions.</p></div>
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>RSV</h3><p>For adults 75 and older, and adults 50 and older at higher risk.</p></div>
+      <div class="card"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><h3>Tdap, hepatitis &amp; more</h3><p>Tetanus, diphtheria and whooping cough, hepatitis A and B, and HPV.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container split split--top">
+    <div>
+      <h2 class="h2">Travel vaccines</h2>
+      <p class="lead">Traveling abroad? Some countries need vaccines like typhoid or hepatitis A. Talk to us 4 to 6 weeks before your trip so there's time for every dose.</p>
+      <a class="btn btn--primary" href="#book">Ask about travel vaccines</a>
+    </div>
+    <div>
+      <h2 class="h2">Rapid testing &amp; screenings</h2>
+      <ul class="checklist">
+        <li><div><strong>Rapid flu and strep tests</strong><br><span class="muted">Results in minutes. No appointment needed.</span></div></li>
+        <li><div><strong>Blood pressure checks</strong><br><span class="muted">Free, any time we're open.</span></div></li>
+        <li><div><strong>Blood sugar checks</strong><br><span class="muted">Ask a pharmacist at the counter.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="book">
+  <div class="container form-shell">
+    <div class="form-card">
+      <h2 class="h2">Request a vaccine appointment</h2>
+      <p class="muted">We'll call you to confirm a time. You can also just walk in.</p>
+      <form data-form="vaccine" data-prefix="VX" data-title="Vaccine appointment request" action="#" method="post" class="mt-3">
+        <div class="notice notice--error" data-form-error hidden><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><p>Sorry, your request didn't go through. Please call <a href="tel:{{site.phoneHref}}">{{site.phone}}</a>.</p></div>
+        <div class="fields">
+          <div class="field"><label for="v-first">First name<span class="req" aria-hidden="true">*</span></label><input class="input" id="v-first" name="first_name" autocomplete="given-name" required></div>
+          <div class="field"><label for="v-last">Last name<span class="req" aria-hidden="true">*</span></label><input class="input" id="v-last" name="last_name" autocomplete="family-name" required></div>
+          <div class="field"><label for="v-dob">Date of birth<span class="req" aria-hidden="true">*</span></label><input class="input" id="v-dob" name="dob" type="date" data-past autocomplete="bday" required></div>
+          <div class="field"><label for="v-phone">Phone<span class="req" aria-hidden="true">*</span></label><input class="input" id="v-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(631) 555-0123" pattern="\(\d{3}\) \d{3}-\d{4}" data-pattern-msg="Enter a 10-digit phone number." required></div>
+          <div class="field">
+            <label for="v-vaccine">Vaccine<span class="req" aria-hidden="true">*</span></label>
+            <select class="select" id="v-vaccine" name="vaccine" required>
+              <option value="">Choose a vaccine…</option>
+              <option value="flu">Flu shot</option>
+              <option value="covid">COVID-19</option>
+              <option value="shingles">Shingles</option>
+              <option value="pneumonia">Pneumonia</option>
+              <option value="rsv">RSV</option>
+              <option value="tdap">Tdap</option>
+              <option value="hepatitis">Hepatitis A / B</option>
+              <option value="travel">Travel vaccine</option>
+              <option value="other">Other / not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="v-when">Preferred day and time</label>
+            <select class="select" id="v-when" name="preferred_time">
+              <option value="any">Any time</option>
+              <option value="weekday-morning">Weekday morning</option>
+              <option value="weekday-afternoon">Weekday afternoon</option>
+              <option value="saturday">Saturday</option>
+            </select>
+          </div>
+          <div class="field"><label for="v-plan">Insurance plan <span class="muted">(optional)</span></label><input class="input" id="v-plan" name="insurance_plan"></div>
+          <div class="field"><label for="v-member">Member ID <span class="muted">(optional)</span></label><input class="input" id="v-member" name="member_id"></div>
+          <div class="field field--full"><label for="v-notes">Anything we should know? <span class="muted">(optional)</span></label><textarea class="textarea" id="v-notes" name="notes" placeholder="e.g. travel destination and dates"></textarea></div>
+          <div class="field field--full" data-field><label class="check"><input type="checkbox" name="consent" value="Yes" data-label="Agreed to be contacted" required> <span>I agree to be contacted by phone about this request.</span></label></div>
+        </div>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave empty<input name="company_website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="form-foot">
+          <p class="secure-note"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> We'll call you within one business day</p>
+          <button class="btn btn--primary" type="submit">Send request</button>
+        </div>
+      </form>
+      <div class="form-success" data-form-success>
+        <div class="form-success__icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 class="h2">Thank you, we got your request</h2>
+        <p class="lead">We'll call you to confirm a time for your vaccine.</p>
+        <p>Your reference: <span class="ref" data-ref></span></p>
+      </div>
+    </div>
+    <aside class="aside-sticky">
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-card"/></svg> Bring with you</h3>
+        <ul class="checklist" style="font-size:1rem">
+          <li>Your insurance card</li>
+          <li>A photo ID</li>
+          <li>Your vaccine record, if you have it</li>
+        </ul>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg> Children</h3>
+        <p>Age rules are different for each vaccine. Please call us before bringing a child in for a vaccine.</p>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> Walk-in hours</h3>
+        <ul class="hours" data-hours>{{hoursList}}</ul>
+      </div>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,85 @@
+<!--meta {"title": "Contact & Directions", "crumb": "Contact", "description": "Contact Victoria Specialty Pharmacy, 355 Broadway, Amityville, NY 11701. Call (631) 608-2457. Open Mon–Fri 10–6, Sat 10–2. Directions, hours and a message form."} -->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-current="page">Contact</li></ol>
+    <h1>Contact us</h1>
+    <p class="lead">Call, email, send a message or stop by the pharmacy. We reply during business hours.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="contact-cards">
+      <a class="contact-card reveal" href="tel:{{site.phoneHref}}"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><small>Call us</small><strong>{{site.phone}}</strong><small><span data-open-status>Mon–Fri 10–6 · Sat 10–2</span></small></a>
+      <a class="contact-card reveal reveal-d1" href="{{site.mapsUrl}}" target="_blank" rel="noopener"><span class="hv-ico hv-ico--gold"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><small>Visit</small><strong>{{site.address.street}}</strong><small>{{site.address.city}}, {{site.address.region}} {{site.address.postal}}</small></a>
+      <a class="contact-card reveal reveal-d2" href="mailto:{{site.email}}"><span class="hv-ico hv-ico--green"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><small>Email</small><strong>Write to us</strong><small>{{site.email}}</small></a>
+      <div class="contact-card reveal reveal-d3"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></span><small>Fax (prescribers)</small><strong>{{site.fax}}</strong><small>Prescriptions &amp; records</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container form-shell">
+    <div class="form-card">
+      <h2 class="h2">Send us a message</h2>
+      <p class="muted">For refills, please use the <a href="/refill/">refill form</a>. It's faster.</p>
+      <form data-form="contact" data-prefix="MSG" data-title="Website message" action="#" method="post" class="mt-3">
+        <div class="notice"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><p>Please don't include detailed medical information here. For anything urgent, call us. In an emergency, call 911.</p></div>
+        <div class="notice notice--error" data-form-error hidden><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg><p>Sorry, your message didn't go through. Please call <a href="tel:{{site.phoneHref}}">{{site.phone}}</a>.</p></div>
+        <div class="fields">
+          <div class="field"><label for="c-name">Full name<span class="req" aria-hidden="true">*</span></label><input class="input" id="c-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="c-phone">Phone<span class="req" aria-hidden="true">*</span></label><input class="input" id="c-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" pattern="\(\d{3}\) \d{3}-\d{4}" data-pattern-msg="Enter a 10-digit phone number." required></div>
+          <div class="field"><label for="c-email">Email</label><input class="input" id="c-email" name="email" type="email" autocomplete="email"></div>
+          <div class="field">
+            <label for="c-topic">Topic<span class="req" aria-hidden="true">*</span></label>
+            <select class="select" id="c-topic" name="topic" required>
+              <option value="">Choose a topic…</option>
+              <option value="general">General question</option>
+              <option value="specialty">Specialty medication</option>
+              <option value="insurance">Insurance &amp; pricing</option>
+              <option value="delivery">Delivery</option>
+              <option value="review">Book a medication review</option>
+              <option value="vaccine">Vaccines</option>
+              <option value="supplies">Medical supplies</option>
+              <option value="prescriber">Prescriber / clinic</option>
+              <option value="feedback">Feedback</option>
+            </select>
+          </div>
+          <div class="field field--full"><label for="c-msg">Message<span class="req" aria-hidden="true">*</span></label><textarea class="textarea" id="c-msg" name="message" minlength="10" required></textarea></div>
+          <div class="field field--full" data-field><label class="check"><input type="checkbox" name="consent" value="Yes" data-label="Agreed to be contacted" required> <span>I agree to be contacted about my message.</span></label></div>
+        </div>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave empty<input name="company_website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="form-foot">
+          <p class="secure-note"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> We usually reply within one business day</p>
+          <button class="btn btn--accent" type="submit">Send message</button>
+        </div>
+      </form>
+      <div class="form-success" data-form-success>
+        <div class="form-success__icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 class="h2">Message sent</h2>
+        <p class="lead">Thanks for reaching out. We'll get back to you within one business day.</p>
+        <p>Your reference: <span class="ref" data-ref></span></p>
+      </div>
+    </div>
+
+    <aside class="aside-sticky">
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> Hours</h3>
+        <ul class="hours" data-hours>{{hoursList}}</ul>
+      </div>
+      <div class="aside-card">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-car"/></svg> Getting here</h3>
+        <p>We're on Broadway (Route 110) in Amityville. On-site parking and a wheelchair-accessible entrance are available.</p>
+        <a class="btn btn--primary btn--block mt-2" href="{{site.mapsUrl}}" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="map-card" style="aspect-ratio:16/7">
+      <iframe title="Map showing {{site.name}} at {{site.address.street}}, {{site.address.city}}" src="https://www.google.com/maps?q=Victoria+Specialty+Pharmacy,+355+Broadway,+Amityville,+NY+11701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,59 @@
+<!--meta {"title": "About Us", "crumb": "About", "description": "Victoria Specialty Pharmacy is an independent pharmacy at 355 Broadway in Amityville, NY, offering prescriptions, specialty medications and free local delivery."} -->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-current="page">About</li></ol>
+    <h1>About Victoria Specialty Pharmacy</h1>
+    <p class="lead">We're an independent pharmacy at {{site.address.street}} in {{site.address.city}}, New York. We fill everyday prescriptions and specialty medications, and we deliver for free to the surrounding area.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container split">
+    <div class="photo photo--tall">
+      <img src="/assets/img/photos/pharmacist-counter.jpg" alt="Smiling pharmacist at the pharmacy counter" width="1600" height="1067">
+    </div>
+    <div>
+      <h2 class="h2">Why people choose us</h2>
+      <p>Because we're not part of a chain, we can give each person more time. When there's a problem with your insurance or your prescription, we pick up the phone and sort it out with your doctor or your plan instead of sending you away.</p>
+      <p>We also help patients who take specialty medications. These usually need extra paperwork and can be very expensive, so we handle the prior authorization and look for copay help.</p>
+      <div class="quote-panel mt-3">
+        <blockquote>"If you have a question about your medication, just ask us. That's what we're here for."</blockquote>
+        <p class="muted mb-0">The pharmacy team at Victoria</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">What you can expect</h2>
+    </div>
+    <div class="grid grid-4">
+      <div class="value"><span class="hv-ico" style="margin-bottom:14px"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>A pharmacist on the phone</h3><p>Call during business hours and you'll talk to a person.</p></div>
+      <div class="value"><span class="hv-ico" style="margin-bottom:14px"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Careful checking</h3><p>A licensed pharmacist checks every prescription before it goes out.</p></div>
+      <div class="value"><span class="hv-ico" style="margin-bottom:14px"><svg class="i" aria-hidden="true"><use href="#i-dollar"/></svg></span><h3>Honest pricing</h3><p>We'll tell you about cheaper options when there are any.</p></div>
+      <div class="value"><span class="hv-ico" style="margin-bottom:14px"><svg class="i" aria-hidden="true"><use href="#i-access"/></svg></span><h3>Easy to visit</h3><p>On-site parking and a wheelchair-accessible entrance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="trust-row">
+      <div class="trust-item"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><strong>Licensed in New York</strong><small>NYS Board of Pharmacy</small></div></div>
+      <div class="trust-item"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><div><strong>HIPAA compliant</strong><small>Your information stays private</small></div></div>
+      {{#if site.rating.show}}<div class="trust-item"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></span><div><strong>{{site.rating.value}} stars on Google</strong><small>{{site.rating.count}} reviews</small></div></div>{{/if}}
+      <div class="trust-item"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><div><strong>Independent</strong><small>{{site.address.city}}, NY</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band">
+      <div><h2 class="h2">Stop by and say hello</h2><p>{{site.address.street}}, {{site.address.city}}. Open Monday to Saturday.</p></div>
+      <div class="btn-row"><a class="btn btn--light" href="/contact/">Hours &amp; directions</a><a class="btn btn--primary" href="tel:{{site.phoneHref}}">{{site.phone}}</a></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--light" href="/" aria-label="{{site.name}}, home">
+          <img src="/assets/img/logo.svg" alt="" width="44" height="44">
+          <span class="brand__name">Victoria<span class="brand__sub">Specialty Pharmacy</span></span>
+        </a>
+        <p>Independent pharmacy at {{site.address.street}} in {{site.address.city}}, NY. Prescriptions, specialty medications and free local delivery.</p>
+        <p class="footer-license"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg> Licensed by the New York State Board of Pharmacy{{#if site.licenseNumber}} · Reg. #{{site.licenseNumber}}{{/if}}</p>
+        <div class="social">
+          {{#if site.social.facebook}}<a href="{{site.social.facebook}}" aria-label="{{site.name}} on Facebook"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a>{{/if}}
+          {{#if site.social.instagram}}<a href="{{site.social.instagram}}" aria-label="{{site.name}} on Instagram"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a>{{/if}}
+          {{#if site.social.google}}<a href="{{site.social.google}}" aria-label="{{site.name}} reviews on Google"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></a>{{/if}}
+        </div>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Pharmacy</h2>
+        <ul class="footer-links">
+          <li><a href="/specialty-pharmacy/">Specialty medications</a></li>
+          <li><a href="/refill/">Refill a prescription</a></li>
+          <li><a href="/transfer/">Transfer a prescription</a></li>
+          <li><a href="/vaccines/">Vaccines &amp; flu shots</a></li>
+          <li><a href="/medical-supplies/">Medical supplies</a></li>
+          <li><a href="/delivery/">Free local delivery</a></li>
+          <li><a href="/prescribers/">For prescribers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Help</h2>
+        <ul class="footer-links">
+          <li><a href="/services/">All services</a></li>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/contact/">Contact &amp; directions</a></li>
+          <li><a href="/privacy/">Privacy &amp; HIPAA</a></li>
+          <li><a href="/privacy/#accessibility">Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Visit us</h2>
+        <address class="footer-address">
+          <a href="{{site.mapsUrl}}" target="_blank" rel="noopener">{{site.address.street}}<br>{{site.address.city}}, {{site.address.region}} {{site.address.postal}}</a>
+        </address>
+        <ul class="footer-contact">
+          <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:{{site.phoneHref}}">{{site.phone}}</a></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Fax {{site.fax}}</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:{{site.email}}">{{site.email}}</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Hours</h2>
+        <ul class="hours hours--footer" data-hours>{{hoursList}}</ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{year}} {{site.name}}. All rights reserved.</p>
+      <p class="footer-emergency"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg> Medical emergency? Call 911. Poison Control: 1-800-222-1222.</p>
+      <p><a href="/privacy/">Privacy</a> · <a href="/privacy/#npp">Notice of Privacy Practices</a> · <a href="/sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-dock" aria-label="Quick actions">
+  <a href="/refill/"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg>Refill</a>
+  <a href="/transfer/"><svg class="i" aria-hidden="true"><use href="#i-swap"/></svg>Transfer</a>
+  <a href="{{site.mapsUrl}}" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+  <a href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+</nav>

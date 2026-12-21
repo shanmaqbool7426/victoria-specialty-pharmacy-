@@ -1,0 +1,49 @@
+{
+  "name": "Victoria Specialty Pharmacy",
+  "shortName": "Victoria",
+  "tagline": "Specialty & community pharmacy in Amityville, NY",
+  "description": "Victoria Specialty Pharmacy in Amityville, NY: specialty medications, prior authorization and copay help, free local delivery, easy refills and transfers, and pharmacists who know you by name.",
+  "url": "https://victoriaspecialitypharmacy.com",
+  "phone": "(631) 608-2457",
+  "phoneHref": "+16316082457",
+  "fax": "(631) 608-2460",
+  "email": "info@victoriaspecialitypharmacy.com",
+  "address": {
+    "street": "355 Broadway",
+    "city": "Amityville",
+    "region": "NY",
+    "postal": "11701",
+    "country": "US"
+  },
+  "geo": { "lat": 40.6836818, "lng": -73.4170082 },
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+Specialty+Pharmacy+355+Broadway+Amityville+NY+11701",
+  "timezone": "America/New_York",
+  "hours": {
+    "mon": ["10:00", "18:00"],
+    "tue": ["10:00", "18:00"],
+    "wed": ["10:00", "18:00"],
+    "thu": ["10:00", "18:00"],
+    "fri": ["10:00", "18:00"],
+    "sat": ["10:00", "14:00"],
+    "sun": null
+  },
+  "rating": {
+    "show": true,
+    "value": "5.0",
+    "count": "35"
+  },
+  "delivery": {
+    "area": "Amityville and the South Shore",
+    "towns": ["Amityville", "Copiague", "Massapequa", "Massapequa Park", "Lindenhurst", "Farmingdale", "West Babylon", "North Babylon"],
+    "zips": ["11701", "11726", "11758", "11762", "11757", "11735", "11704", "11703"]
+  },
+  "licenseNumber": "",
+  "forms": {
+    "web3formsKey": ""
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "google": ""
+  }
+}

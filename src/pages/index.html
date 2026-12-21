@@ -1,0 +1,205 @@
+<!--meta {"title": "Pharmacy in Amityville, NY | Prescriptions, Specialty & Free Delivery", "description": "Victoria Specialty Pharmacy at 355 Broadway, Amityville, NY. Prescription refills and transfers, specialty medications, insurance help and free local delivery. Call (631) 608-2457.", "nav": "home"} -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      {{#if site.rating.show}}
+      <a class="pill-badge" href="{{site.mapsUrl}}" target="_blank" rel="noopener">
+        <span class="pill-badge__stars" aria-hidden="true"><svg class="i i--fill"><use href="#i-star"/></svg><svg class="i i--fill"><use href="#i-star"/></svg><svg class="i i--fill"><use href="#i-star"/></svg><svg class="i i--fill"><use href="#i-star"/></svg><svg class="i i--fill"><use href="#i-star"/></svg></span>
+        <span class="pill-badge__tag">{{site.rating.value}}</span> on Google ({{site.rating.count}} reviews)
+      </a>
+      {{/if}}
+      <h1 class="h1">Your local pharmacy on Broadway in Amityville</h1>
+      <p class="lead">Prescriptions, specialty medications and free delivery to your home. When you call, you talk to a pharmacist, not a phone menu.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/refill/"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg> Refill a prescription</a>
+        <a class="btn btn--ghost" href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Call {{site.phone}}</a>
+      </div>
+      <ul class="hero-points">
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Free local delivery</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Most insurance accepted</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Free parking</li>
+      </ul>
+    </div>
+    <div class="hero__photo">
+      <div class="photo">
+        <img src="/assets/img/photos/pharmacist-patient.jpg" alt="Pharmacist explaining a prescription bottle to a patient at the pharmacy counter" width="1600" height="1280" fetchpriority="high">
+      </div>
+      <div class="visit-card">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <div><strong data-open-status>Mon–Fri 10–6, Sat 10–2</strong><small>{{site.address.street}}, {{site.address.city}}</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quick" aria-label="Quick actions">
+  <div class="container">
+    <div class="quick__grid">
+      <a class="quick-card" href="/refill/">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg></span>
+        <div><h3>Refill a prescription</h3><p>Send your Rx number online. We'll call when it's ready.</p></div>
+      </a>
+      <a class="quick-card" href="/transfer/">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-swap"/></svg></span>
+        <div><h3>Transfer to us</h3><p>Tell us your old pharmacy. We do the rest.</p></div>
+      </a>
+      <a class="quick-card" href="/delivery/">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg></span>
+        <div><h3>Free delivery</h3><p>To your door in Amityville and nearby towns.</p></div>
+      </a>
+      <a class="quick-card" href="/contact/">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <div><h3>Hours &amp; directions</h3><p>{{site.address.street}}, {{site.address.city}}, NY</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">How we can help</h2>
+      <p>Everything you'd expect from your pharmacy, plus help with specialty medications that most stores don't offer.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="photo-card">
+        <img src="/assets/img/photos/pharmacist-shelves.jpg" alt="Pharmacist taking a medication from the pharmacy shelf" width="1600" height="1067" loading="lazy">
+        <div class="photo-card__body">
+          <h3>Prescriptions &amp; refills</h3>
+          <p>New prescriptions, refills and transfers. Ask us to line up your refills so you can pick them all up on one day.</p>
+          <a class="link-arrow card-link" href="/refill/">Request a refill <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="photo-card">
+        <img src="/assets/img/photos/insulin-pens.jpg" alt="Injection pens on a table" width="1600" height="2400" loading="lazy">
+        <div class="photo-card__body">
+          <h3>Specialty medications</h3>
+          <p>Injectables and other specialty drugs. We handle prior authorizations and look for copay assistance for you.</p>
+          <a class="link-arrow card-link" href="/specialty-pharmacy/">About specialty services <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="photo-card">
+        <img src="/assets/img/photos/delivery.jpg" alt="Package being handed over at a front door" width="1600" height="2000" loading="lazy">
+        <div class="photo-card__body">
+          <h3>Free local delivery</h3>
+          <p>We deliver prescriptions free in Amityville, Copiague, Massapequa, Lindenhurst and nearby areas.</p>
+          <a class="link-arrow card-link" href="/delivery/">Check your ZIP code <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="service-list">
+      <a href="/transfer/"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-swap"/></svg></span><div><h3>Prescription transfers</h3><p>Switch from another pharmacy in a few minutes.</p></div></a>
+      <a href="/services/#reviews"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-clipboard"/></svg></span><div><h3>Medication reviews</h3><p>Go over all your medications with a pharmacist.</p></div></a>
+      <a href="/services/#savings"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-dollar"/></svg></span><div><h3>Insurance &amp; savings help</h3><p>We look for the lowest price on your medication.</p></div></a>
+      <a href="/vaccines/"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></span><div><h3>Vaccines &amp; flu shots</h3><p>Walk in or book. Most vaccines are covered by insurance.</p></div></a>
+      <a href="/medical-supplies/"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-access"/></svg></span><div><h3>Medical supplies</h3><p>Diabetic supplies, wound care, walkers and more.</p></div></a>
+      <a href="/prescribers/"><span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-steth"/></svg></span><div><h3>For doctors' offices</h3><p>E-prescribe or fax prescriptions to us.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container split">
+    <div class="photo photo--tall">
+      <img src="/assets/img/photos/pharmacist-counter.jpg" alt="Smiling pharmacist standing at the pharmacy counter" width="1600" height="1067" loading="lazy">
+    </div>
+    <div>
+      <h2 class="h2">An independent pharmacy, not a chain</h2>
+      <p class="lead">We're a neighborhood pharmacy, so we can take the time to help. Bring your questions to the counter or call us. You'll get a real answer from a pharmacist.</p>
+      <ul class="checklist mt-3">
+        <li>Short waits and friendly service</li>
+        <li>We call your doctor and your insurance when there's a problem</li>
+        <li>We help you find copay cards and cheaper generics</li>
+        <li>Wheelchair-accessible entrance and on-site parking</li>
+      </ul>
+      <div class="btn-row mt-4">
+        <a class="btn btn--primary" href="/transfer/">Switch to Victoria</a>
+        <a class="btn btn--ghost" href="/about/">About us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">Switching pharmacies is easy</h2>
+      <p>You don't need to call your old pharmacy. We take care of it.</p>
+    </div>
+    <ol class="steps">
+      <li class="step"><h3>Give us your details</h3><p>Fill out the transfer form or call us with your name, date of birth and current pharmacy.</p></li>
+      <li class="step"><h3>We transfer your prescriptions</h3><p>We contact your old pharmacy and check your insurance. If we need anything from your doctor, we'll let you know.</p></li>
+      <li class="step"><h3>Pick up or get delivery</h3><p>We'll call you when it's ready. Pick it up at the store or we'll deliver it for free.</p></li>
+    </ol>
+    <p class="mt-4"><a class="btn btn--primary" href="/transfer/">Start a transfer</a></p>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container split">
+    <div>
+      <h2 class="h2">Free prescription delivery</h2>
+      <p class="lead">Can't make it to the store? We'll bring your medications to you, at no extra charge. Refrigerated medications are packed to stay cold.</p>
+      <form class="zip-form" data-zip-check>
+        <label class="visually-hidden" for="zip-home">Your ZIP code</label>
+        <input class="input" id="zip-home" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Enter your ZIP code">
+        <button class="btn btn--primary" type="submit">Check</button>
+      </form>
+      <p class="zip-result" data-zip-result aria-live="polite"></p>
+      <ul class="towns" aria-label="Areas we deliver to">
+        <li>Amityville</li><li>Copiague</li><li>Massapequa</li><li>Massapequa Park</li><li>Lindenhurst</li><li>Farmingdale</li><li>West Babylon</li><li>North Babylon</li>
+      </ul>
+    </div>
+    <div class="map-card">
+      <iframe title="Map showing {{site.name}} at {{site.address.street}}, {{site.address.city}}" src="https://www.google.com/maps?q=Victoria+Specialty+Pharmacy,+355+Broadway,+Amityville,+NY+11701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map-card__label">
+        <span class="hv-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <div><strong>{{site.address.street}}</strong><small>{{site.address.city}}, {{site.address.region}} {{site.address.postal}}</small></div>
+        <a class="btn btn--primary btn--sm" href="{{site.mapsUrl}}" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container--narrow">
+    <div class="section-head">
+      <h2 class="h2">Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Do you take my insurance?</summary>
+        <div class="faq-item__body"><p>We accept most major insurance plans. Call {{site.phone}} with your insurance card and we'll check for you.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What is a specialty medication?</summary>
+        <div class="faq-item__body"><p>Specialty medications are used for long-term or complex conditions like rheumatoid arthritis, multiple sclerosis or hepatitis C. They often need approval from your insurance first (a prior authorization) and some need to be kept in the fridge. We handle these for you.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How much does delivery cost?</summary>
+        <div class="faq-item__body"><p>Local delivery is free. <a href="/delivery/">Check if we deliver to your ZIP code</a>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What are your hours?</summary>
+        <div class="faq-item__body"><p>Monday to Friday 10 AM to 6 PM, Saturday 10 AM to 2 PM. Closed on Sunday.</p></div>
+      </details>
+    </div>
+    <p class="mt-3"><a class="link-arrow" href="/faq/">More questions and answers <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 class="h2">Have a question about your medication?</h2>
+        <p>Call us or stop by. Our pharmacists are happy to help.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--light" href="tel:{{site.phoneHref}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> {{site.phone}}</a>
+        <a class="btn btn--primary" href="{{site.mapsUrl}}" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
